@@ -1,0 +1,15 @@
+.env
+client_secret.json
+token.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/assets/*
+data/voice/*
+data/output/*
+data/temp/*
+!data/assets/.gitkeep
+!data/voice/.gitkeep
+!data/output/.gitkeep
+!data/temp/.gitkeep
